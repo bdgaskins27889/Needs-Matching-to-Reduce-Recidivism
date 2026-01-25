@@ -1,1 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Data (IMPORTANT)
+data/svori/
+data/raw/
+*.sav
+*.dta
+*.rds
+*.csv
+*.xlsx
+
+# Secrets
+.env
+*.key
+*.pem
 
