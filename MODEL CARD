@@ -1,0 +1,47 @@
+# Model Card — Needs-Matching to Reduce Recidivism
+
+## Model Overview
+
+**Name:** Needs-Matching to Reduce Recidivism Framework
+**Type:** Interpretable recommendation / ranking system
+**Primary Goal:** Support reentry stability by matching individuals to the most appropriate services based on needs, constraints, and timing.
+
+This system is a **decision-support tool**, not a behavioral prediction model.
+
+---
+
+## Intended Use
+
+This framework is intended to:
+
+* Support **human-led case management** decisions
+* Improve alignment between individuals and available services
+* Reduce churn, disengagement, and service mismatch
+* Inform **program design, sequencing, and evaluation**
+
+Appropriate users include:
+
+* Reentry service providers
+* Case managers and program coordinators
+* Workforce development agencies
+* Researchers evaluating reentry outcomes
+
+---
+
+## Out-of-Scope Use (Prohibited)
+
+This model must **not** be used for:
+
+* Predicting criminal behavior or recidivism risk
+* Surveillance or enforcement decision-making
+* Automated denial of services
+* Punitive supervision classification
+
+The framework prioritizes **support and fit**, not control or punishment.
+
+---
+
+## Data Description
+
+**Data Type:** Needs indicators and contextual constraints
+**Granularity:** Individual-level or a
